@@ -1,6 +1,6 @@
-# Introduction to Data Science for Economists
+# Data Science for Applied Economics
 
-This page provides access to teaching materials for my **Introduction to Data Science for Economists** course at the Université Clermont Auvergne (UCA).
+This page provides access to teaching materials for my **Data Science for Applied Economics** course at the Université Clermont Auvergne (UCA).
 
 The course introduces data science tools and approaches useful for applied economic research, with a particular focus on practical applications in **Python**. It was developed for the UCA Masters 2 *Science des données pour le développement* course and draws many of its examples and applications from development economics.
 
